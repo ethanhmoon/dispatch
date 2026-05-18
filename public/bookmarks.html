@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarks — Dispatch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+    <script src="bookmarks.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">Dispatch</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="bookmarks.html" class="active">Bookmarks</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Your Bookmarks</h1>
+
+        <h2>By Category</h2>
+        <div class="chart-container">
+            <canvas id="categoryChart"></canvas>
+        </div>
+
+        <h2>Saved Articles</h2>
+        <div class="grid" id="savedGrid">
+        </div>
+    </div>
+</body>
+</html>
